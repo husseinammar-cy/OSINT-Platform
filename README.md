@@ -1,6 +1,6 @@
 # 🛰️ Advanced OSINT Platform
 
-**[🌐 جرّب المشروع مباشرة](https://husseinammr.github.io/OSINT-Platform/)**
+**[🌐 جرّب المشروع مباشرة](https://husseinammar-cy.github.io/OSINT-Platform/)**
 
 ![Status](https://img.shields.io/badge/status-active-success)
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
@@ -83,6 +83,6 @@ This tool is for educational and ethical use only. Do not use it for illegal act
 
 <div align="center">
 
-**Developed by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
+**Developed by [Hussein Ammar](https://github.com/husseinammar-cy)** · حسين عمار
 
 </div>
