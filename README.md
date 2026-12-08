@@ -1,4 +1,6 @@
-# 🛰️ Advanced OSINT Platform https://husseinammr.github.io/OSINT-Platform/ للتجربة المشروع
+# 🛰️ Advanced OSINT Platform
+
+**[🌐 جرّب المشروع مباشرة](https://husseinammr.github.io/OSINT-Platform/)**
 
 ![Status](https://img.shields.io/badge/status-active-success)
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
@@ -74,3 +76,13 @@ frontend/index.html
 
 This tool is for educational and ethical use only. Do not use it for illegal activities.
 
+
+
+<!-- author-footer -->
+---
+
+<div align="center">
+
+**Developed by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
+
+</div>
